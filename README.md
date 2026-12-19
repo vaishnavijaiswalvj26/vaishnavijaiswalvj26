@@ -6,11 +6,10 @@ I'm currently exploring Python, data analysis, and the world of technology. I en
 
 ## 💻 Skills I'm Learning
 
-- Python
-- Pandas
-- Matplotlib
-- Data Analysis
-- Data Visualisation
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📊 My Projects
 
